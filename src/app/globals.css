@@ -1,0 +1,121 @@
+@import "tailwindcss";
+
+:root {
+  --background: #FFFFFF;
+  --foreground: #222222; /* Text Dark Gray */
+  --card: #FFFFFF;
+  --card-border: rgba(42, 45, 52, 0.08);
+  --muted: #7A7A7A; /* Supporting Steel Gray */
+  --light-gray: #F6F8FA;
+  
+  --primary-brand: #2A2D34; /* Deep Navy */
+  --accent-brand: #CC5500; /* Burnt Orange */
+}
+
+@theme {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-border: var(--card-border);
+  --color-muted: var(--muted);
+  --color-light-gray: var(--light-gray);
+  
+  /* Strictly defined colors */
+  --color-navy: #2A2D34;
+  --color-orange: #CC5500;
+  --color-lightgray: #F6F8FA;
+  --color-steel: #7A7A7A;
+  --color-darkgray: #222222;
+  
+  /* Font Families */
+  --font-sans: var(--font-inter), sans-serif;
+  --font-heading: var(--font-poppins), sans-serif;
+}
+
+/* Base resets & styles */
+body {
+  background-color: #FFFFFF;
+  color: #222222;
+  font-family: var(--font-inter), sans-serif;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+/* Custom glassmorphism classes */
+.glass {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(42, 45, 52, 0.06);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid var(--card-border);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.glass-card:hover {
+  transform: translateY(-4px);
+  border-color: #CC5500;
+  box-shadow: 0 10px 30px -10px rgba(42, 45, 52, 0.1);
+}
+
+/* Blueprint line animation styling */
+.blueprint-bg {
+  background-size: 40px 40px;
+  background-image: 
+    linear-gradient(to right, rgba(42, 45, 52, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(42, 45, 52, 0.03) 1px, transparent 1px);
+}
+
+.blueprint-axis {
+  background-size: 200px 200px;
+  background-image: 
+    linear-gradient(to right, rgba(42, 45, 52, 0.06) 2px, transparent 2px),
+    linear-gradient(to bottom, rgba(42, 45, 52, 0.06) 2px, transparent 2px);
+}
+
+/* Custom transitions and scrollbar */
+::selection {
+  background-color: #CC5500;
+  color: #FFFFFF;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F6F8FA;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(42, 45, 52, 0.15);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #CC5500;
+}
+
+@keyframes drawLine {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.animate-draw {
+  stroke-dasharray: 1000;
+  stroke-dashoffset: 1000;
+  animation: drawLine 3s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+/* Dot grid overlay */
+.dot-grid {
+  background-image: radial-gradient(rgba(42, 45, 52, 0.05) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
