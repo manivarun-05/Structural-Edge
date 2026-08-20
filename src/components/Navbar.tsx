@@ -117,9 +117,9 @@ export default function Navbar() {
             <Phone className="w-3.5 h-3.5 text-orange" />
             <span>+91 79893 96656</span>
           </a>
-          <a href="mailto:Vydik19@gmail.com" className="flex items-center space-x-1.5 hover:text-orange transition-colors">
+          <a href="mailto:structuraledgeconstants@gmail.com" className="flex items-center space-x-1.5 hover:text-orange transition-colors">
             <Mail className="w-3.5 h-3.5 text-orange" />
-            <span>Vydik19@gmail.com</span>
+            <span>structuraledgeconstants@gmail.com</span>
           </a>
         </div>
         <div className="hidden sm:block">

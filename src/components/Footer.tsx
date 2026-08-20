@@ -115,13 +115,12 @@ export default function Footer() {
                 <Phone className="w-4 h-4 text-orange flex-shrink-0 mt-0.5" />
                 <div className="flex flex-col text-xs text-gray-300">
                   <a href="tel:+917989396656" className="hover:text-white">Office Contact: +91 79893 96656</a>
-                  <a href="tel:+919010166416" className="hover:text-white mt-1">Founder (D. Vydik): +91 90101 66416</a>
                   <a href="tel:+918367489212" className="hover:text-white mt-1">Co-Founder (S. Irfan): +91 83674 89212</a>
                 </div>
               </div>
               <div className="flex items-center space-x-2">
                 <Mail className="w-4 h-4 text-orange flex-shrink-0" />
-                <a href="mailto:Vydik19@gmail.com" className="hover:text-white transition-colors">Vydik19@gmail.com</a>
+                <a href="mailto:structuraledgeconstants@gmail.com" className="hover:text-white transition-colors">structuraledgeconstants@gmail.com</a>
               </div>
             </div>
           </div>

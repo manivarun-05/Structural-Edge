@@ -931,9 +931,6 @@ export default function Home() {
                         <span className="font-semibold text-white">Office Contact:</span> <a href="tel:+917989396656" className="hover:text-orange transition-colors">+91 79893 96656</a>
                       </p>
                       <p className="mt-1 text-white/70">
-                        <span className="font-semibold text-white">Founder (Devarakonda Vydik):</span> <a href="tel:+919010166416" className="hover:text-orange transition-colors">+91 90101 66416</a>
-                      </p>
-                      <p className="mt-1 text-white/70">
                         <span className="font-semibold text-white">Co-Founder (Shaik Irfan):</span> <a href="tel:+918367489212" className="hover:text-orange transition-colors">+91 83674 89212</a>
                       </p>
                       <p className="mt-1 text-white/70">
@@ -947,7 +944,7 @@ export default function Home() {
                     <div>
                       <h4 className="font-heading font-bold text-white uppercase tracking-wider">Email Coordinates</h4>
                       <p className="mt-1 text-white/70">
-                        <a href="mailto:Vydik19@gmail.com" className="hover:text-orange transition-colors">Vydik19@gmail.com</a>
+                        <a href="mailto:structuraledgeconstants@gmail.com" className="hover:text-orange transition-colors">structuraledgeconstants@gmail.com</a>
                       </p>
                     </div>
                   </div>
@@ -957,7 +954,7 @@ export default function Home() {
               {/* Direct Link Shortcuts */}
               <div className="mt-12 pt-6 border-t border-white/10 flex flex-col sm:flex-row gap-3 relative z-10">
                 <a
-                  href={`https://wa.me/+919010166416?text=${encodeURIComponent("Hello Structural Edge Consultants, I'd like to inquire about an engineering design.")}`}
+                  href={`https://wa.me/+917989396656?text=${encodeURIComponent("Hello Structural Edge Consultants, I'd like to inquire about an engineering design.")}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex-1 inline-flex items-center justify-center px-4 py-3 rounded-xl bg-orange hover:bg-orange/90 text-white font-sans text-xs font-bold shadow-md transition-colors"
@@ -966,7 +963,7 @@ export default function Home() {
                   <span>Chat on WhatsApp</span>
                 </a>
                 <a
-                  href="tel:+919010166416"
+                  href="tel:+917989396656"
                   className="flex-1 inline-flex items-center justify-center px-4 py-3 rounded-xl bg-white/10 hover:bg-white/20 text-white font-sans text-xs font-bold transition-colors border border-white/10"
                 >
                   <Phone className="w-4 h-4 mr-2 text-orange" />

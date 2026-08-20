@@ -28,7 +28,7 @@ export default function FloatingActions() {
   };
 
   // Pre-configured WhatsApp details
-  const whatsappNumber = "+919010166416";
+  const whatsappNumber = "+917989396656";
   const whatsappMsg = encodeURIComponent(
     "Hello Structural Edge Consultants, I'd like to discuss a new engineering project."
   );
@@ -49,7 +49,7 @@ export default function FloatingActions() {
 
       {/* Direct Call Button */}
       <a
-        href="tel:+919010166416"
+        href="tel:+917989396656"
         className="p-3.5 rounded-full bg-navy text-white shadow-lg hover:bg-navy/90 border border-slate-700 transition-all duration-300 transform hover:scale-110 active:scale-95 flex items-center justify-center focus:outline-none"
         aria-label="Call Founder"
       >
